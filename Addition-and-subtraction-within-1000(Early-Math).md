@@ -1,0 +1,23 @@
+<table class="tableizer-table">
+<thead><tr class="tableizer-firstrow"><th>Practice for your next test</th><th>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000?t=practice</th></tr></thead><tbody>
+ <tr><td>Adding 1s, 10s, and 100s</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-add-ones-tens-hundreds/v/adding-ten-or-one-hundred</td></tr>
+ <tr><td>Adding 10 or 100</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-add-ones-tens-hundreds/v/adding-ten-or-one-hundred</td></tr>
+ <tr><td>Adding 1s, 10s, and 100s</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-add-ones-tens-hundreds/v/adding-hundreds-tens-and-ones</td></tr>
+ <tr><td>Add 10s and 100s (no regrouping)</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-add-ones-tens-hundreds/e/add-within-1000--level-1</td></tr>
+ <tr><td>Adding 3-digit numbers (no regrouping)</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-add-ones-tens-hundreds/v/adding-three-digit-numbers-without-regrouping</td></tr>
+ <tr><td>Add 2- and 3-digit numbers (no regrouping)</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-add-ones-tens-hundreds/e/add-within-1000--level-2</td></tr>
+ <tr><td>Subtracting 1s, 10s, and 100s</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-sub-ones-tens-hundreds/v/subtracting-hundreds-and-tens</td></tr>
+ <tr><td>Subtracting 1, 10, or 100</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-sub-ones-tens-hundreds/v/subtracting-hundreds-and-tens</td></tr>
+ <tr><td>Subtracting 1s, 10s, and 100s</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-sub-ones-tens-hundreds/v/subtracting-3-digits</td></tr>
+ <tr><td>Subtract 10s and 100s (no regrouping)</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-sub-ones-tens-hundreds/e/subtract-within-1000--level-1</td></tr>
+ <tr><td>Subtracting 3-digit numbers (no regrouping)</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-sub-ones-tens-hundreds/v/subtracting-three-digit-numbers-without-regrouping</td></tr>
+ <tr><td>Subtract 2- and 3-digit numbers (no regrouping)</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-sub-ones-tens-hundreds/e/subtract-within-1000--level-2</td></tr>
+ <tr><td>Strategies for adding 2- and 3-digit numbers</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-strategies-for-adding-two-and-three-digit-numbers/v/breaking-apart-three-digit-addition-problems</td></tr>
+ <tr><td>Breaking apart 3-digit addition problems</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-strategies-for-adding-two-and-three-digit-numbers/v/breaking-apart-three-digit-addition-problems</td></tr>
+ <tr><td>Break apart 3-digit addition problems</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-strategies-for-adding-two-and-three-digit-numbers/e/break-apart-three-dig-add</td></tr>
+ <tr><td>Solving 3-digit addition in your head</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-strategies-for-adding-two-and-three-digit-numbers/v/rethinking-three-digit-addition-for-mental-calculation</td></tr>
+ <tr><td>Addition using groups of 10 and 100</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-strategies-for-adding-two-and-three-digit-numbers/v/addition-using-groups-of-10-and-100</td></tr>
+ <tr><td>Add using groups of 10 and 100</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-strategies-for-adding-two-and-three-digit-numbers/e/making-100-and-1000</td></tr>
+ <tr><td>Adding and subtracting on number line 2</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-strategies-for-adding-two-and-three-digit-numbers/v/exercise-for-numberline-addition-and-subtraction</td></tr>
+ <tr><td>Add and subtract on a number line</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-1000/cc-early-math-strategies-for-adding-two-and-three-digit-numbers/e/adding-and-subtracting-within-1000-using-a-number-line</td></tr>
+</tbody></table>
