@@ -1,0 +1,73 @@
+<table class="tableizer-table">
+<thead><tr class="tableizer-firstrow"><th>Practice for your next test</th><th>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100?t=practice</th></tr></thead><tbody>
+ <tr><td>Adding 1s and 10s</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-ones-tens/v/comparing-adding-1-and-10</td></tr>
+ <tr><td>Adding 1 vs. adding 10</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-ones-tens/v/comparing-adding-1-and-10</td></tr>
+ <tr><td>Add 1 or 10</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-ones-tens/e/add-within-100--level-1</td></tr>
+ <tr><td>Understanding place value when adding tens</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-ones-tens/v/understanding-place-value-while-adding-tens</td></tr>
+ <tr><td>Understanding place value when adding ones</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-ones-tens/v/understanding-place-value-when-adding-ones</td></tr>
+ <tr><td>Adding 1s and 10s guided practice</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-ones-tens/a/adding-1s-and-10s-practice</td></tr>
+ <tr><td>Add 1s or 10s (no regrouping)</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-ones-tens/e/adding-1s-or-10s-to-two-digit-numbers</td></tr>
+ <tr><td>Subtracting 1s and 10s</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-sub-ones-tens/v/comparing-subtracting-1-and-10</td></tr>
+ <tr><td>Subtracting 1 vs. subtracting 10</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-sub-ones-tens/v/comparing-subtracting-1-and-10</td></tr>
+ <tr><td>Subtract 1 or 10</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-sub-ones-tens/e/subtract-with-in-100-level-1</td></tr>
+ <tr><td>Subtracting 1s using place value</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-sub-ones-tens/v/understanding-place-value-while-subtracting-ones</td></tr>
+ <tr><td>Subtracting 10s using place value</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-sub-ones-tens/v/understanding-place-value-when-subtracting-tens</td></tr>
+ <tr><td>Subtracting 1s or 10s (no regrouping)</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-sub-ones-tens/e/subtracting-1s-or-10s</td></tr>
+ <tr><td>Intro to addition with 2-digit numbers</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-two-dig-intro/v/adding-two-digit-numbers-no-regrouping</td></tr>
+ <tr><td>Adding 2-digit numbers without regrouping 1</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-two-dig-intro/v/adding-two-digit-numbers-no-regrouping</td></tr>
+ <tr><td>Adding 2-digit numbers without regrouping 2</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-two-dig-intro/v/adding-two-digit-numbers-without-regrouping</td></tr>
+ <tr><td>Add 2-digit numbers (no regrouping)</td><td>ttps://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-two-dig-intro/e/add-within-100--level-2</td></tr>
+ <tr><td>Breaking apart 2-digit addition problems</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-two-dig-intro/v/breaking-apart-two-digit-addition-problems</td></tr>
+ <tr><td>Break apart 2-digit addition problems</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-two-dig-intro/e/breaking-apart-two-digit-addition-problems</td></tr>
+ <tr><td>Regrouping to add 1-digit number</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-two-dig-intro/v/regrouping-when-adding-two-digit-and-one-digit-number</td></tr>
+ <tr><td>Adding by making a group of 10</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-two-dig-intro/v/adding-by-getting-to-group-of-10-first</td></tr>
+ <tr><td>Regroup when adding 1-digit numbers</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-two-dig-intro/e/regroup-two-digit-plus-one-digit</td></tr>
+ <tr><td>Intro to subtraction with 2-digit numbers</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-sub-two-dig-intro/v/subtracting-2-digit-numbers-without-regrouping</td></tr>
+ <tr><td>Subtracting 2-digit numbers without regrouping 1</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-sub-two-dig-intro/v/subtracting-2-digit-numbers-without-regrouping</td></tr>
+ <tr><td>Subtracting two-digit numbers without regrouping (example 2)</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-sub-two-dig-intro/v/subtracting-two-digit-numbers-without-regrouping</td></tr>
+ <tr><td>Subtract 2-digit numbers (no regrouping)</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-sub-two-dig-intro/e/subtract-within-100-level-2</td></tr>
+ <tr><td>Subtracting a 1-digit number with regrouping</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-sub-two-dig-intro/v/regrouping-to-subtract-one-digit-number</td></tr>
+ <tr><td>Subtract 1-digit numbers with regrouping</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-sub-two-dig-intro/e/regroup-two-dig-minus-one-dig</td></tr>
+ <tr><td>Strategies for adding and subtracting within 100</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-strategies-for-adding-within-100/v/addition-using-groups-of-10-intro</td></tr>
+ <tr><td>Adding 53+17 by making a group of 10</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-strategies-for-adding-within-100/v/addition-using-groups-of-10-intro</td></tr>
+ <tr><td>Add 2-digit numbers by making tens</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-strategies-for-adding-within-100/e/making-100</td></tr>
+ <tr><td>Adding by making a group of 10</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-strategies-for-adding-within-100/v/adding-by-getting-to-group-of-10-first</td></tr>
+ <tr><td>Add 2-digit numbers by making tens 2</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-strategies-for-adding-within-100/e/making-100-level-2</td></tr>
+ <tr><td>Strategies for adding 2-digit numbers</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-strategies-for-adding-within-100/v/example-exercises-on-ways-to-add-two-digit-numbers</td></tr>
+ <tr><td>Select strategies for adding within 100</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-strategies-for-adding-within-100/e/select-strategies-for-adding-within-100</td></tr>
+ <tr><td>Addition and subtraction with number lines</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-strategies-for-adding-within-100/v/correct-number-lines-for-addition-and-subtraction</td></tr>
+ <tr><td>Add and subtract using a number line</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-strategies-for-adding-within-100/e/add-sub-within-100-w-num-line</td></tr>
+ <tr><td>Addition within 100</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-subtract-100/v/adding-two-digit-numbers-without-regrouping</td></tr>
+ <tr><td>Adding 2-digit numbers without regrouping 2</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-subtract-100/v/adding-two-digit-numbers-without-regrouping</td></tr>
+ <tr><td>Adding with regrouping</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-subtract-100/v/addition-with-regrouping</td></tr>
+ <tr><td>Add within 100</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-subtract-100/e/addition_3</td></tr>
+ <tr><td>Subtraction within 100</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/subtraction-within-100/v/subtracting-2-digit-numbers-without-regrouping</td></tr>
+ <tr><td>Subtracting 2-digit numbers without regrouping 1</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/subtraction-within-100/v/subtracting-2-digit-numbers-without-regrouping</td></tr>
+ <tr><td>Subtracting with regrouping (borrowing)</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/subtraction-within-100/v/introduction-to-regrouping-borrowing</td></tr>
+ <tr><td>Subtract within 100</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/subtraction-within-100/e/subtraction_3</td></tr>
+ <tr><td>Word problems within 100</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-sub-100-word-problems/v/adding-and-subtracting-on-number-line-word-problems</td></tr>
+ <tr><td>Adding and subtracting on number line word problems</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-sub-100-word-problems/v/adding-and-subtracting-on-number-line-word-problems</td></tr>
+ <tr><td>Add and subtract on the number line word problems</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-sub-100-word-problems/e/adding-and-subtracting-on-the-number-line-word-problems</td></tr>
+ <tr><td>Subtraction word problem: tennis balls</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-sub-100-word-problems/v/losing-tennis-balls</td></tr>
+ <tr><td>Addition word problem: horses</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-sub-100-word-problems/v/fence-posts-for-horses</td></tr>
+ <tr><td>Add and subtract within 100 word problems 1</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-sub-100-word-problems/e/addition-and-subtraction-word-problems-within-100--level-1</td></tr>
+ <tr><td>Subtraction word problem: snow</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-sub-100-word-problems/v/snow-on-friday</td></tr>
+ <tr><td>Subtraction word problem: crayons</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-sub-100-word-problems/v/using-crayons</td></tr>
+ <tr><td>Add and subtract within 100 word problems 2</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-sub-100-word-problems/e/addition-and-subtraction-word-problems-within-100--level-2</td></tr>
+ <tr><td>Word problems with "more" and "fewer" (within 100)</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-more-fewer-100/v/fewer-word-problems</td></tr>
+ <tr><td>Subtraction word problem: basketball</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-more-fewer-100/v/fewer-word-problems</td></tr>
+ <tr><td>Add and subtract within 100 word problems 3</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-more-fewer-100/e/addition-and-subtraction-word-problems-within-100--level-3</td></tr>
+ <tr><td>Addition word problem: starfish</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-more-fewer-100/v/starfish-rulers</td></tr>
+ <tr><td>Addition word problem: spots</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-more-fewer-100/v/spots-on-a-die</td></tr>
+ <tr><td>Challenging add and subtract word problems (within 100)</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-more-fewer-100/e/addition-and-subtraction-word-problems-within-100--level-4</td></tr>
+ <tr><td>Skip-counting</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-skip-counting/v/skip-counting-by-5-example</td></tr>
+ <tr><td>Skip-counting by 5s</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-skip-counting/v/skip-counting-by-5-example</td></tr>
+ <tr><td>Skip-count by 5s</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-skip-counting/e/skip-counting-by-5s</td></tr>
+ <tr><td>Counting by 10s</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-skip-counting/v/counting-by-tens-examples</td></tr>
+ <tr><td>Skip-count by 10s</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-skip-counting/e/skip-counting-by-10s</td></tr>
+ <tr><td>Skip-counting by 100s</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-skip-counting/v/skip-counting-by-100-example</td></tr>
+ <tr><td>Skip-counting by 100s</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-skip-counting/e/skip-counting-by-100s</td></tr>
+ <tr><td>Addition and subtraction missing value problems</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-sub-miss-value-prob/v/missing-numbers-in-addition-and-subtraction-within-100</td></tr>
+ <tr><td>Missing numbers in addition and subtraction</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-sub-miss-value-prob/v/missing-numbers-in-addition-and-subtraction-within-100</td></tr>
+ <tr><td>Find the missing number (add and subtract within 100)</td><td>https://www.khanacademy.org/math/early-math/cc-early-math-add-sub-100/cc-early-math-add-sub-miss-value-prob/e/find-the-missing-number-add-sub-within-100</td></tr>
+</tbody></table>
