@@ -1,0 +1,11 @@
+<table class="tableizer-table">
+<thead><tr class="tableizer-firstrow"><th>Title</th><th>URL</th><th>Subject</th></tr></thead><tbody>
+ <tr><td>LeBron Asks: What muscles do we use when shooting a basket?</td><td>https://www.khanacademy.org/partner-content/science-engineering-partners/lebron-asks-subject/lebron-asks/v/lebron-asks-what-muscles-do-we-use-when-shooting-a-basket</td><td>LeBron asks</td></tr>
+ <tr><td>LeBron Asks: How does shooting a basketball illustrate Newton's 3rd Law?</td><td>https://www.khanacademy.org/partner-content/science-engineering-partners/lebron-asks-subject/lebron-asks/v/lebron-asks-about-newton-s-3rd-law</td><td>LeBron asks</td></tr>
+ <tr><td>LeBron Asks: If Earth's history were a basketball game, when did humans appear?</td><td>https://www.khanacademy.org/partner-content/science-engineering-partners/lebron-asks-subject/lebron-asks/v/lebron-asks-about-comparing-earth-s-history-to-a-basketball-game</td><td>LeBron asks</td></tr>
+ <tr><td>LeBron Asks: Why does sweating cool you down?</td><td>https://www.khanacademy.org/partner-content/science-engineering-partners/lebron-asks-subject/lebron-asks/v/lebron-asks-why-does-sweating-cool-you-down</td><td>LeBron asks</td></tr>
+ <tr><td>LeBron Asks: Why does humidity make it feel hotter?</td><td>https://www.khanacademy.org/partner-content/science-engineering-partners/lebron-asks-subject/lebron-asks/v/lebron-asks-why-does-humidity-make-it-feel-hotter</td><td>LeBron asks</td></tr>
+ <tr><td>Free-throw probability</td><td>https://www.khanacademy.org/partner-content/science-engineering-partners/lebron-asks-subject/lebron-asks/v/lebron-asks-about-the-chances-of-making-10-free-throws</td><td>LeBron asks</td></tr>
+ <tr><td>Three-pointer vs free-throw probability</td><td>https://www.khanacademy.org/partner-content/science-engineering-partners/lebron-asks-subject/lebron-asks/v/lebron-asks-about-free-throws-versus-three-pointers</td><td>LeBron asks</td></tr>
+ <tr><td>Monte Carlo simulation to answer LeBron's question</td><td>https://www.khanacademy.org/partner-content/science-engineering-partners/lebron-asks-subject/lebron-asks/v/monte-carlo-simulation-to-answer-lebron-s-question</td><td>LeBron asks</td></tr>
+</tbody></table>
